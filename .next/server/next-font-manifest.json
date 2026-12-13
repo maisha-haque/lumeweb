@@ -1,0 +1,47 @@
+{
+  "app": {
+    "[project]/app/_not-found/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/cart/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/checkout/confirmation/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/checkout/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/products/[slug]/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/shop/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ],
+    "[project]/app/wishlist/page": [
+      "static/media/b190af36c9e7f718-s.p.1t1ox7t-8xjh-.woff2",
+      "static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2",
+      "static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

@@ -1,0 +1,39 @@
+{
+  "version": 4,
+  "routes": {
+    "/products/[slug]": {},
+    "/products/mara-leather-tote": {},
+    "/products/cloud-runner-sneaker": {},
+    "/products/halo-anc-headphones": {},
+    "/products/solo-classic-36mm": {},
+    "/products/isla-linen-shirt": {},
+    "/products/fjord-chunky-knit": {},
+    "/products/riva-cat-eye-shades": {},
+    "/products/terra-speckled-vase": {},
+    "/products/kanso-wide-linen-trouser": {},
+    "/products/nord-crossbody-sling": {},
+    "/products/solstice-loafer": {},
+    "/products/aura-waffle-linen-throw": {},
+    "/products/velo-studio-earbuds": {},
+    "/products/atelier-silk-neckerchief": {}
+  },
+  "dynamicRoutes": {
+    "/products/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": "/products/[slug]/page",
+      "fallbackRevalidate": false,
+      "fallbackRootParams": [],
+      "fallbackRouteParams": [
+        {
+          "paramName": "slug",
+          "paramType": "dynamic"
+        }
+      ],
+      "fallbackSourceRoute": "/products/[slug]",
+      "routeRegex": "^\\/products\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}

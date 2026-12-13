@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/checkout/confirmation/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\n\nexport const metadata: Metadata = {\n  title: \"Order Confirmation — lumé.\",\n  description: \"Simulated demo order confirmation receipt for lumé.\",\n};\n\nexport default function CheckoutConfirmationLayout({\n  children,\n}: LayoutProps<\"/checkout/confirmation\">) {\n  return children;\n}\n"],"names":["metadata","title","description","CheckoutConfirmationLayout","children"],"mappings":"iBAOe,SAASG,AAA2B,UACjDC,CAAQ,CAC8B,EACtC,OAAOA,CACT,eATkC,CAChCH,MAAO,6BACPC,YAAa,qDACf"}},
+    {"offset": {"line": 0, "column": 207}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 214}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 242}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
